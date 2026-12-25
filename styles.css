@@ -644,7 +644,7 @@ h2 {
   vertical-align: 1px;
 }
 
-/* Featured project */
+/* Featured projects */
 
 .project-card {
   position: relative;
@@ -657,6 +657,10 @@ h2 {
   border-radius: 24px;
   background: linear-gradient(135deg, rgba(8, 33, 27, 0.9), rgba(3, 15, 12, 0.82));
   box-shadow: var(--shadow);
+}
+
+.project-card + .project-card {
+  margin-top: clamp(20px, 3vw, 28px);
 }
 
 .project-card::before {

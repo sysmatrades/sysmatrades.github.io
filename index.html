@@ -197,9 +197,9 @@
     <section class="section" id="work" aria-labelledby="work-title">
       <div class="container">
         <div class="section-head" data-reveal>
-          <p class="section-kicker">03 — Featured project</p>
-          <h2 id="work-title">ForexFactory Discord Alerts</h2>
-          <p class="section-sub">ForexFactory economic-calendar alerts for Discord — scheduled in UTC, delivered in each member's local time.</p>
+          <p class="section-kicker">03 — Featured projects</p>
+          <h2 id="work-title">Built in the open.</h2>
+          <p class="section-sub">Self-hosted Discord and trading tools, open-sourced with clean documentation and MIT licenses.</p>
         </div>
 
         <article class="project-card" data-reveal>
@@ -240,6 +240,49 @@
               <div>
                 <dt>Stack</dt>
                 <dd>Python 3.10+ · discord.py · curl_cffi · BeautifulSoup</dd>
+              </div>
+            </dl>
+          </aside>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-main">
+            <span class="project-badge">Open source · Python · Flutter</span>
+            <p>GuardRails puts hard, non-negotiable guardrails around MT5 and cTrader trading. Trade by Discord command or from the Android app; the backend sizes each position from a fixed risk percentage, sets take-profit automatically at 3.25R and enforces daily loss limits, position caps and the daily reset in code — not settings you can loosen mid-session.</p>
+
+            <div class="flow" aria-label="GuardRails flow">
+              <span>Discord / Android</span><i aria-hidden="true">→</i>
+              <span>FastAPI backend</span><i aria-hidden="true">→</i>
+              <span>Risk guard</span><i aria-hidden="true">→</i>
+              <span>MT5 · cTrader</span>
+            </div>
+
+            <div class="project-actions">
+              <a class="btn btn-primary" href="https://github.com/sysmatrades/GuardRails" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+            </div>
+          </div>
+
+          <aside class="project-specs" aria-label="GuardRails details">
+            <dl>
+              <div>
+                <dt>Risk guard</dt>
+                <dd>Fixed-risk sizing (1% challenge / 0.5% funded) · 3 losses/day · 3 open positions</dd>
+              </div>
+              <div>
+                <dt>Automation</dt>
+                <dd>Automatic 3.25R take-profit · break-even protection · live fill/close alerts</dd>
+              </div>
+              <div>
+                <dt>Platforms</dt>
+                <dd>MetaTrader 5 under Linux/Wine · cTrader Open API</dd>
+              </div>
+              <div>
+                <dt>Daily reset</dt>
+                <dd>5 PM New York market close, applied server-side at 22:00 / 21:00 UTC</dd>
+              </div>
+              <div>
+                <dt>Stack</dt>
+                <dd>Python 3.10+ · FastAPI · discord.py · Flutter · MQL5</dd>
               </div>
             </dl>
           </aside>
