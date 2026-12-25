@@ -25,7 +25,7 @@ Then open <http://localhost:8000>.
 │   ├── favicon.png     # browser and home-screen icon
 │   ├── og-image.jpg    # 1200×630 social share card
 │   └── certificates/
-│       └── pip-collector.png   # redacted: name replaced, QR removed
+│       └── pip-collector.png
 └── .nojekyll           # serve files directly, no Jekyll processing
 ```
 
