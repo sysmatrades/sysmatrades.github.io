@@ -677,6 +677,15 @@ h2 {
   z-index: 1;
 }
 
+.project-title {
+  margin: 0 0 14px;
+  color: var(--text);
+  font-size: clamp(1.65rem, 2.7vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+}
+
 .project-badge {
   display: inline-block;
   margin-bottom: 16px;
